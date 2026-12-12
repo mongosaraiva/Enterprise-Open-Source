@@ -15,7 +15,7 @@ Open source. Enterprise capability. No unnecessary vendor lock-in.
 | File | Description |
 | --- | --- |
 | [alternative-to.md](alternative-to.md) | Open-source alternatives to popular closed-source apps and services (office, communication, media, design, development and more) |
-| [infrastructure-stack.md](infrastructure-stack.md) | A reference open-source stack for a self-hosted private data center, built around Debian GNU/Linux |
+| [reference-stack.md](reference-stack.md) | A reference open-source stack for a self-hosted private data center, built around Debian GNU/Linux |
 
 ## Why open source?
 
