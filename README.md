@@ -1,6 +1,14 @@
-# FOSS Central
+## Enterprise Open Source
 
-A practical guide to replacing proprietary software with free and open-source (FOSS) alternatives, for both everyday users and organizations.
+Enterprise-grade capabilities. Open technologies. Freedom and control without compromise.
+
+A practical knowledge hub dedicated to discovering, evaluating, deploying and managing Free and Open Source Software (FOSS) as alternatives to proprietary enterprise solutions.
+
+Enterprise Open Source provides technical guides, comparisons, implementation strategies and best practices for individuals, IT professionals and organizations looking to build secure, scalable, reliable and cost-effective IT environments using open-source technologies.
+
+From infrastructure and cybersecurity to collaboration, productivity, cloud platforms and business applications, the goal is to demonstrate that open source can deliver enterprise-grade capabilities while preserving transparency, flexibility, independence and control.
+
+Open source. Enterprise capability. No unnecessary vendor lock-in.
 
 ## Contents
 
