@@ -22,7 +22,7 @@ This Enterprise Open Source stack is designed for a self-hosted private data cen
 | BookStack | docs.mycompany.local | Internal knowledge base and documentation wiki |
 | Bitwarden | pass.mycompany.local | Password and secure credential management |
 | Zabbix | mon.mycompany.local | Infrastructure monitoring, metrics and dashboards |
-| Wazuh | sec.mycompany.local | Threat detection, log analysis, file integrity monitoring, vulnerability detection and compliance |
+| Wazuh | siem.mycompany.local | Threat detection, log analysis, file integrity monitoring, vulnerability detection and compliance |
 | GLPI | itsm.mycompany.local | Helpdesk and ticketing, IT asset inventory (CMDB), change and incident management |
 | Nextcloud | colab.mycompany.local | File sync and sharing, calendar, contacts and office documents |
 | Carbonio | mail.mycompany.local | Business email, calendar, contacts and collaboration |
