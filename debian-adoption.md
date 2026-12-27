@@ -6,6 +6,9 @@
 
 [Why Debian Is the Only Linux OS Big Tech Can't Ruin](https://www.youtube.com/watch?v=RrUBX7cuvUM)
 
+[Why Debian Is the Only Linux OS Big Tech Can't Ruin](https://www.youtube.com/watch?v=RrUBX7cuvUM)
+
+[]()
 
 ## 2. Distributions that moved to Debian
 
