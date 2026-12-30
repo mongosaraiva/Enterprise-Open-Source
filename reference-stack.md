@@ -34,6 +34,7 @@ This Enterprise Open Source stack is designed for a self-hosted private data cen
 
 | Platform  | Responsibility                                               | Access URL               |
 | --------- | ------------------------------------------------------------ |--------------------------|
+| Samba AD + Keycloak + SSSD  | Identity Management, Domain Services, LDAP, Kerberos and SSO | id.company.local|
 | BookStack | Knowledge Base and Technical Documentation                   |docs.company.local        |
 | GLPI      | IT Service Management (ITSM) and IT Asset Management         |sdesk.company.local       |
 | Bitwarden | Password and Team Credentials Management                     |pass.company.local        |
