@@ -36,4 +36,4 @@ This Enterprise Open Source stack is designed for a self-hosted private data cen
 | GLPI      | IT Service Management (ITSM) and IT Asset Management         |
 | Bitwarden | Password and Team Credentials Management                     |
 | Nextcloud | File Sharing, Collaboration and Document Management          |
-| ERP       | Enterprise Resource Planning and Business Process Management |
+| Odoo      | Enterprise Resource Planning and Business Process Management |
