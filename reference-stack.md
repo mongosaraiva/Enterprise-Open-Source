@@ -1,32 +1,39 @@
 
-# Reference Stack
+# ** Reference Stack**
 
 This Enterprise Open Source stack is designed for a self-hosted private data center and is built on open-source software. It is centered on Debian GNU/Linux, and most of its platform components are Debian-based. The exception being OPNsense, which is based on FreeBSD.
   
+## **1. Infrastructure & Virtualization**
 
-## The Stack
-| Software | DNS Entry | Primary Function |
-|---|---|---|
-| Proxmox VE | pve.mycompany.local | Virtual machines and LXC containers |
-| TrueNAS | nas.mycompany.local | Central NAS, SAN and shared storage |
-| OPNsense | nfw.mycompany.local | Next-generation firewall, network security, VPN and routing |
-| Proxmox Datacenter Manager | pdm.mycompany.local | Manages multiple Proxmox environments from one place |
-| Proxmox Backup Server | pbs.mycompany.local | Backup, deduplication and recovery |
-| Debian GNU/Linux |  — | Open-source operating system for servers and workstations |
-| OpenTofu | — | Infrastructure as code; declaratively provisions and manages cloud and on-premises resources |
-| OpenBao | bao.mycompany.local | Secrets and encryption management, including credentials, keys and PKI certificates |
-| Gitea | git.mycompany.local | Git repositories, CI/CD pipelines and container registry |
-| PostgreSQL / MariaDB | — | Relational database shared by the business apps |
-| Ansible | — | Infrastructure automation, configuration management and application deployment |
-|Samba AD DC + Keycloak | dc.mycompany.local | Central directory (LDAP/Kerberos/DNS, AD-compatible) with SSO, OIDC/SAML and MFA|
-| BookStack | docs.mycompany.local | Internal knowledge base and documentation wiki |
-| Bitwarden | pass.mycompany.local | Password and secure credential management |
-| Zabbix | mon.mycompany.local | Infrastructure monitoring, metrics and dashboards |
-| Wazuh | soc.mycompany.local | Threat detection, log analysis, file integrity monitoring, vulnerability detection and compliance |
-| GLPI | sdesk.mycompany.local | Helpdesk and ticketing, IT asset inventory (CMDB), change and incident management |
-| Nextcloud | colab.mycompany.local | File sync and sharing, calendar, contacts and office documents |
-| Carbonio | mail.mycompany.local | Business email, calendar, contacts and collaboration |
-| Odoo | portal.mycompany.local | ERP, CRM, accounting, inventory and HR |
-| FreePBX | pbx.mycompany.local | IP phone system (Asterisk-based) |
-| OpenVPN | vpn.mycompany.com | Secure remote access VPN |
-| |www.mycompany.com|
+| Platform                   | Responsibility                         |
+| -------------------------- | -------------------------------------- |
+| Proxmox VE                 | Virtualization and VM Management       |
+| Proxmox Datacenter Manager | Centralized Infrastructure Management  |
+| Proxmox Backup Server      | Backup, Recovery and Disaster Recovery |
+
+## **2. Security & Monitoring**
+
+| Platform | Responsibility                         |
+| -------- | -------------------------------------- |
+| OPNsense | Firewall, Routing and Network Security |
+| Zabbix   | Infrastructure Monitoring and Alerting |
+| Wazuh    | Security Monitoring, SIEM and XDR      |
+
+## **3. Operational & Automation**
+
+| Platform | Responsibility                                  |
+| -------- | ----------------------------------------------- |
+| Gitea    | Git Repository and Source Code Management       |
+| OpenTofu | Infrastructure as Code (IaC)                    |
+| OpenBao  | Secrets Management, PKI and Machine Credentials |
+| Ansible  | Configuration Management and IT Automation      |
+
+## **4. Business & Corporate Services**
+
+| Platform  | Responsibility                                               |
+| --------- | ------------------------------------------------------------ |
+| BookStack | Knowledge Base and Technical Documentation                   |
+| GLPI      | IT Service Management (ITSM) and IT Asset Management         |
+| Bitwarden | Password and Team Credentials Management                     |
+| Nextcloud | File Sharing, Collaboration and Document Management          |
+| ERP       | Enterprise Resource Planning and Business Process Management |
