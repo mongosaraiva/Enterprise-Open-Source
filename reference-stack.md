@@ -16,7 +16,7 @@ This Enterprise Open Source stack is designed for a self-hosted private data cen
 
 | Platform | Responsibility                         | Access URL               |
 | -------- | -------------------------------------- |--------------------------|
-| OPNsense | Firewall, Routing and Network Security |fw.company.local|
+| OPNsense | Firewall, Routing and Network Security, Certificate Authority |fw.company.local|
 | Zabbix   | Infrastructure Monitoring and Alerting |mon.company.local |
 | Wazuh    | Security Monitoring, SIEM and XDR      |sec.company.local |
 | Graylog	 |Centralized Log Management, Log Analysis and Alerting |logs.company.local|
