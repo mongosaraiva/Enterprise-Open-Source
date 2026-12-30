@@ -10,6 +10,7 @@ This Enterprise Open Source stack is designed for a self-hosted private data cen
 | Proxmox VE                 | Virtualization and VM Management       |
 | Proxmox Datacenter Manager | Centralized Infrastructure Management  |
 | Proxmox Backup Server      | Backup, Recovery and Disaster Recovery |
+| TrueNAS | Network Attached Storage (NAS) and Storage Management |
 
 ## **2. Security & Monitoring**
 
@@ -18,6 +19,7 @@ This Enterprise Open Source stack is designed for a self-hosted private data cen
 | OPNsense | Firewall, Routing and Network Security |
 | Zabbix   | Infrastructure Monitoring and Alerting |
 | Wazuh    | Security Monitoring, SIEM and XDR      |
+| Graylog	 |Centralized Log Management, Log Analysis and Alerting |
 
 ## **3. Operational & Automation**
 
@@ -37,3 +39,4 @@ This Enterprise Open Source stack is designed for a self-hosted private data cen
 | Bitwarden | Password and Team Credentials Management                     |
 | Nextcloud | File Sharing, Collaboration and Document Management          |
 | Odoo      | Enterprise Resource Planning and Business Process Management |
+| FreePBX	  | IP PBX, VoIP Telephony and Unified Communications            |
