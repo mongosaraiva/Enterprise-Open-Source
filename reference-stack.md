@@ -1,5 +1,5 @@
 
-# ** Reference Stack**
+# **Reference Stack**
 
 This Enterprise Open Source stack is designed for a self-hosted private data center and is built on open-source software. It is centered on Debian GNU/Linux, and most of its platform components are Debian-based. The exception being OPNsense, which is based on FreeBSD.
   
